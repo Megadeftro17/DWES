@@ -1,0 +1,17 @@
+{
+    "name": "root/composer",
+    "require": {
+        "stichoza/google-translate-php": "^5.3"
+    },
+    "autoload": {
+        "classmap": [
+            "./class"
+        ],
+        "psr-4": {
+            "Utilidades\\": "./class",
+            "Utilidades\\Controllers\\": "./class/controllers",
+            "Utilidades\\Models\\": "./class/models",
+            "Utilidades\\Views\\": "./class/view"
+        }
+    }
+}
