@@ -1,25 +1,27 @@
 <?php
-session_start();
-$msg = $_GET['msg'] ?? '';
 
-$nombre = $_SESSION['nombre'] ?? '';
-if($nombre != ''){
-    header("location: ");
+
+session_start();
+
+$mensaje = $_GET['mensaje']??"";
+
+$nombre = $_SESSION['nombre']??"";
+if ($nombre !=""){
+    header("location:sitio.php");
+    exit;
 }
 
-
-if(isset($_POST['submit'])) {
+if (isset($_POST['submit'])){
     $nombre = htmlspecialchars($_POST['nombre']);
     $password = htmlspecialchars($_POST['password']);
-    if ($nombre===$password && $nombre!="") {
+    if ($nombre===$password && $nombre!=""){
         $_SESSION['nombre'] = $nombre;
-        // Función para entregarle una cabecera personalizada
-        header("Location: sitio.php");
-        exit; // Elegante y seguridad
-    } else {
-        $msg = "<span style='color: red'>DATOS INCORRECTOS</span>";
-    }
+        header("location:sitio.php");
+        exit;
+    }else
+        $mensaje = "<span style='color:red'>Datos incorrectos</span>";
 }
+
 
 ?>
 <!doctype html>
@@ -32,15 +34,15 @@ if(isset($_POST['submit'])) {
     <title>Document</title>
 </head>
 <body>
-<form action="indexSitios.php" method="post">
-    <fieldset style="margin: 20px;background-color: antiquewhite;width: 60%;border: solid 2px black">
+<fieldset style="margin:10%;background-color: antiquewhite;width:60%;border:solid 2px blue">
+    <form action="indexSitios.php" method="post">
         <legend>Datos de acceso</legend>
-        Nombre <input type="text" name="nombre"><br/>
+        Nombre <input type="text" name="nombre" ><br />
         Password <input type="text" name="password" id=""><br/>
         <input type="submit" value="Enviar" name="submit">
-    </fieldset>
-</form>
+    </form>
+    <?=$mensaje??""?>
+</fieldset>
 
-<?=$msg ?? ''?>
 </body>
 </html>

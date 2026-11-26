@@ -1,15 +1,16 @@
 <?php
 session_start();
-$nombre = $_SESSION['nombre'] ?? '';
-if($nombre == ""){
-    header("location: indexSitios.php?msg=Debes de autenticarte");
+$nombre = $_SESSION['nombre']??"";
+if ($nombre ==""){
+    header("location:indexSitios.php?mensaje=Debes de autenticarte");
     exit;
 }
-if(isset($_POST['submit'])){
+if (isset($_POST['submit'])){
     session_destroy();
-    header("location: indexSitios.php?msg=Vuelve pronto");
+    header("location:indexSitios.php?mensaje=Vuelve pronto");
     exit;
 }
+
 
 ?>
 
@@ -24,18 +25,17 @@ if(isset($_POST['submit'])){
 </head>
 <body>
 <div>
-    <form action="">
-        <button type="submit" name="submit">Logout</button>
+    conectado como <?=$nombre?>
+    <form action="sitio.php" method="post">
+        <input type="submit" value="Logout" name="submit">
     </form>
+    <hr />
 </div>
-<h1>conectado como <?=$nombre?></h1>
-<hr />
-<h3>Página sitio1</h3>
-<h3>Página sitio1</h3>
-<h4>Página sitio1</h4>
-<h4>Página sitio1</h4>
-<h4>Página sitio1</h4>
-<h5>Página sitio1</h5>
-<h5>Página sitio1</h5>
+<h1>Pagína sitio1</h1>
+<h1>Pagína sitio1</h1>
+<h1>Pagína sitio1</h1>
+<h1>Pagína sitio1</h1>
+<h1>Pagína sitio1</h1>
+
 </body>
 </html>
