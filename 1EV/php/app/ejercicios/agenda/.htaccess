@@ -1,0 +1,5 @@
+RewriteEngine on
+
+RewriteRule ^([a-zA-Z]{2})/?$ indexAgenda.php?idioma=$1 [L,QSA]
+# Recibe esto -> http://localhost/agenda/es
+# Pero Quiero esto -> http://localhost/agenda/index.php?idioma=es

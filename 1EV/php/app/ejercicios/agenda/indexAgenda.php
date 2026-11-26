@@ -1,4 +1,16 @@
 <?php
+// ################################################################################# \\
+// docker exec -u "$(id -u):$(id -g)" -w "/var/www/html/ejercicios/agenda" web composer require stichoza/google-translate-php
+require_once __DIR__.'/vendor/autoload.php';
+use Stichoza\GoogleTranslate\GoogleTranslate;
+
+$idioma = $_GET["idioma"] ?? 'es';
+
+$traductor = new GoogleTranslate($idioma, 'es');
+$traductor->preserveParameters("#<[^>]+>#"); // las # son para solo coger valores hasta un punto #
+
+ob_start();
+// ################################################################################# \\
 require_once 'controllers/funciones.php';
 
 // inicializar variables por defecto para evitar errores
@@ -93,3 +105,10 @@ $agendaOculta = json_encode($agenda);
 // introducir el archivo HTML.
 // Se hace abajo para que todas las variables ya esten cargadas
 include 'templates/vista.php';
+
+// ################################################################################# \\
+$contenido = ob_get_clean();
+$traductor->setTarget($idioma);
+$contenido = $traductor->translate($contenido);
+echo "<h1>$contenido</h1>";
+// ################################################################################# \\

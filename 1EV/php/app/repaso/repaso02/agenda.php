@@ -35,7 +35,7 @@ if(isset($_POST['submit'])){
 if(empty($agenda)){
     $agendaHTML .= "<p>No hay contactos guardados todavía</p>";
 } else {
-    $agendaHTML .= "<h3>Contactos agenda (".count($agenda).")</h3>";
+    $agendaHTML .= "<h3>Contactos agenda2 (".count($agenda).")</h3>";
     $agendaHTML .= "<table border='1'>";
     $agendaHTML .= "<tr><th>Nombre</th><th>Telefono</th></tr>";
     foreach ($agenda as $nombre => $telefono){

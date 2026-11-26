@@ -73,6 +73,7 @@ input[type="text"]:focus {
 }
 
 /* Botones */
+/*
 input[type="submit"] {
     background: #2563eb;
     color: white;
@@ -89,7 +90,30 @@ input[type="submit"]:hover {
     background: #1d4ed8;
 }
 
+
 input[type="submit"]:disabled {
+    background: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+}
+*/
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
     background: #cbd5e1;
     color: #64748b;
     cursor: not-allowed;

@@ -36,10 +36,11 @@
         <label for="telefono">Teléfono</label>
         <input type="text" name="telefono" id="telefono" size="15"/><br/>
 
-        <input type="submit" value="Añadir contacto" name="submit">
-        <input type="submit" value="Eliminar contactos" name="submit" <?= $estadoBoton ?>>
+        <button type="submit" name="submit" value="Añadir contacto">Añadir contacto</button>
+        <button type="submit" name="submit" value="Eliminar contactos">Eliminar contactos</button>
 
         <input type="hidden" name="agenda" value='<?= $agendaOculta ?>'>
+    </form>
     </form>
 
     <?= $htmlMensaje ?>
