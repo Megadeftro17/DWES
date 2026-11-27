@@ -1,0 +1,83 @@
+Juego <<mastermind>>
+
+pantalla inicial
+sistema genera clave 4 colores
+intentar acertar cada jugada (poner 4 colores y comprobar)
+
+3 secciones la pantalla (2 izquierda (opciones y realizar jugada) y una derecha que será el historial)
+- opciones juego (botones ver clave que cuando le de se cambie a ocultar clave y si le doy se oculte la clave [la clave se mostrará encima del historial de jugadas], resetear clave)
+- realizar jugada (selector de 4 colores con botón jugar)
+- historial de las jugadas que se realizan
+
+-> En el historial cuando le das te sale un texto mostrando una "tabla" que pone "x posiciones correctas" y "x colores descolocados". Abajo se mostrará una tabla con las jugadas hechas [1 {los colores del input}, posiciones correctas y los colores que lo contienen]
+
+-> Una vez acertado todo o acabados los 15 intentos irá a otra página mostrando el mensaje correspondiente (acierto o fin de intentos)
+
+
+
+
+estructura:
+
+route.php --> Patron de diseño que si leo la accion hace una cosa u otra (todos los eventos tienen que llamarse submit)
+ventana layout.php
+ventana presentacion.php
+pantalla fin.php (contiene doctype con pantalla completa)
+index.php (carga route.php y $vista.php que se encarga de cargar una vista u otra)
+- Si es la primera vez que se carga la url quiero que se vea presentación.php, si aprieto el botón empezar (submit), que se cargue un layout con jugar.php. Si en jugar aprieto la palabra jugar, vuelvo a venir a jugar php, mostraré la jugada, etcetc. Si aprieto mostrar clave mostrará la clave, y todo lo además que hay en las 3 secciones de la pantalla. Siempre que se apriete y no se acaben los intentos o acierte los colores se seguirá jugando.
+
+- Si se ha acertado o supero el límite de intentos se irá a fin.php
+
+
+			===== DIAGRAMA DE CLASES =====
+________________________________________________________________________
+				Jugada
+------------------------------------------------------------------------
+- jugada -> Array 4 colores selccionados por el usuario
+- posiciones (siempre <=colores) -> numero de posiciones acertadas
+- colores -> colores de la jugada
+------------------------------------------------------------------------
+- evaluarJugada()
+________________________________________________________________________
+
+
+
+
+
+________________________________________________________________________
+				Partida					
+------------------------------------------------------------------------
+- 
+------------------------------------------------------------------------
+- main()
+________________________________________________________________________
+
+
+
+
+
+________________________________________________________________________
+				Clave
+------------------------------------------------------------------------
+- password -> Array de 4 colores de la clave generada
+------------------------------------------------------------------------
+- generarClave() -> Generará la clave desde 0
+- verClave() -> Botón para ver la clave 
+- mostrarClave() -> Mostrará la clave en HTML
+________________________________________________________________________
+
+
+
+
+
+			==== REQUISITOS FUNCIONALES ====
+- RF1 -> Mostrar pantalla inicial
+- RNF0 -> Establecer estructura del proyecto (instalar composer, etc)
+
+
+
+
+
+
+
+
+
