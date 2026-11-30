@@ -9,11 +9,16 @@ class ComposerStaticInitd751713988987e9331980363e24189ce
     public static $prefixLengthsPsr4 = array (
         'U' =>
         array (
+            'Utils\\Templates\\' => 16,
             'Utils\\Controllers\\' => 18,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
+        'Utils\\Templates\\' =>
+        array (
+            0 => __DIR__ . '/../..' . '/class/templates',
+        ),
         'Utils\\Controllers\\' =>
         array (
             0 => __DIR__ . '/../..' . '/class/controllers',

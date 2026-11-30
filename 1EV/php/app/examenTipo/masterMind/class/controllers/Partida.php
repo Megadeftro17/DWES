@@ -1,8 +1,7 @@
 <?php
-
 namespace Utils\Controllers;
-
-class Partida
-{
+class Partida {
 
 }
+
+?>
