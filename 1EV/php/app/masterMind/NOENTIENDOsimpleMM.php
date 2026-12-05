@@ -122,7 +122,7 @@ if ($_SESSION['ver_clave']) {
 <body>
     <div>
         <p>Elige un color en cada uno</p>
-        <form action="simpleMM.php" method="post">
+        <form action="NOENTIENDOsimpleMM.php" method="post">
             <label for="color">
                 <select name="colores[]" id="color">
                     <option value="rojo">Rojo</option>
