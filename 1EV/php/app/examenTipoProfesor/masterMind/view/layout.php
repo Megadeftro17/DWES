@@ -7,14 +7,9 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="stylesheet" href="css/style.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
     <title>Document</title>
 </head>
-<script>
-    function cambiarColor(n) {
-        const select = document.getElementById('color' + n);
-        select.className = 'select select-bordered ' + select.value;
-    }
-</script>
 <body>
 
 <main>
@@ -43,6 +38,12 @@
 
     </div>
 </main>
+<script>
+    function cambiarColor(n) {
+        let select = document.getElementById("color" + n);
+        select.className = "select select-bordered " + select.value
+    }
+</script>
 
 <?php if (isset($mensaje_js)): ?>
     <script lang="js">

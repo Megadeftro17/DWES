@@ -20,6 +20,7 @@ function generarClave(array $coloresDisponibles) : array
 }
 
 /**
+/**
  * Genera la clave en la sesión guardándola
  * @param array $coloresDisponibles
  * @return array|mixed

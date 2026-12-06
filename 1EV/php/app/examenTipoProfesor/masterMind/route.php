@@ -1,7 +1,6 @@
 <?php
 
 use Utils\Controllers\Clave;
-use Utils\Controllers\Jugada;
 
 $opcion = $_POST["submit"] ?? "";
 $ver_ocultar_clave = "Ver Clave";
@@ -24,22 +23,21 @@ switch ($opcion) {
         $titulo_js = "Resetear Clave";
         Clave::get_clave();
         break;
-
     case "Jugar":
-        $combinacion = $_POST["combinacion"] ??"";
-        $jugada = new Jugada($combinacion);
-        if($jugada->validar_jugada()){
-            // hacer el metodo validar_jugada() que comprueba que la clave son 4 colores
+        $partida = $_POST["combinacion"] ?? "";
+        $jugada = new Jugada($partida);
+        if ($jugada->validar_jugar()){
             $jugada->jugar();
-            // Hacer el juego
-            $html_jugada_actual=$jugada->save_jugada();
-            // hacer el metodo save_jugada();
+            $html_jugada_actual = $jugada->save_jugada();
             $html_historico = Partida::get_historico_jugadas_html();
-            // hacer metodo get_historico_jugadas_html() para mostrar la información
-        } else{
+        }else{
             $mensaje_js="No has seleccionado 4 colores";
-            $titulo_js = "Jugada incorrecta";
+            $titulo_js="Jugada Incorrecta";
         }
+
+
     default:
         $view = "presentacion";
+
+
 }
