@@ -1,6 +1,8 @@
 <?php
 
 use Utils\Controllers\Clave;
+use Utils\Controllers\Jugada;
+use Utils\Controllers\Partida;
 
 $opcion = $_POST["submit"] ?? "";
 $ver_ocultar_clave = "Ver Clave";
@@ -19,6 +21,7 @@ switch ($opcion) {
 
     case "Resetear clave":
         unset($_SESSION["clave"]);
+        unset($_SESSION["jugadas"]);
         $mensaje_js="Se ha reestablecido la clave";
         $titulo_js = "Resetear Clave";
         Clave::get_clave();
@@ -34,10 +37,7 @@ switch ($opcion) {
             $mensaje_js="No has seleccionado 4 colores";
             $titulo_js="Jugada Incorrecta";
         }
-
-
+        break;
     default:
         $view = "presentacion";
-
-
 }
