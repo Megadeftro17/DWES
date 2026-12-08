@@ -1,35 +1,63 @@
 <?php
 namespace Utils\Controllers;
-
-class Jugada
-{
+class Jugada {
     private array $combinacion;
     private int $posiciones = 0;
     private int $colores = 0;
+    private string $error = "";
+
 
     public function __construct(array $combinacion)
     {
         $this->combinacion = $combinacion;
     }
 
-    public function validar_jugar(): bool
+
+
+    public function getError(): string
     {
-        return count($this->combinacion) === 4
-            && count(array_unique($this->combinacion)) === 4;
+        return $this->error;
     }
 
-    public function jugar(): void
+
+
+    public function esGanador() :bool
+    {
+        return $this->posiciones === 4;
+    }
+
+
+
+
+    public function validar_jugar() : bool
+    {
+        if(count($_SESSION['jugadas'] ?? []) >= 14) {
+            $this->error = "Has agotado el límite de intentos";
+            return false;
+        }
+        if(count($this->combinacion) !== 4 || count(array_unique($this->combinacion)) !== 4) {
+            $this->error = "Debes seleccionar 4 colores diferentes";
+            return false;
+        }
+        return true;
+    }
+
+
+
+    public function jugar() : void
     {
         $claveSecreta = Clave::get_clave();
 
         for ($i = 0; $i < 4; $i++) {
-            if ($this->combinacion[$i] === $claveSecreta[$i]) {
+            if($this->combinacion[$i] === $claveSecreta[$i]) {
                 $this->posiciones++;
-            } elseif (in_array($this->combinacion[$i], $claveSecreta)) {
+                $this->colores++;
+            } elseif (in_array($this->combinacion[$i], $claveSecreta)){
                 $this->colores++;
             }
         }
     }
+
 
     public function save_jugada(): string
     {
@@ -54,6 +82,10 @@ class Jugada
             $_SESSION['jugadas'] = [];
         }
         $_SESSION['jugadas'][] = $html;
+
+        if (count($_SESSION['jugadas']) === 13) {
+            $html .= "<p class='text-warning font-bold mt-2'>CUIDADO ES EL ÚLTIMO INTENTO</p>";
+        }
 
         return $html;
     }

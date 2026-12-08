@@ -48,9 +48,9 @@
 <?php if (isset($mensaje_js)): ?>
     <script>
         Swal.fire({
-            title: "<?=$titulo_js?>",
+            title: "<?= $titulo_js?>",
             text: "<?=$mensaje_js?>",
-            icon: "error"
+            icon: "question"
         });
     </script>
 <?php endif; ?>

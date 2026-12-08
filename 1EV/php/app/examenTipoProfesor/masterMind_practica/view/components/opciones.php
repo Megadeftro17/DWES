@@ -23,6 +23,30 @@
             <button class="btn btn-warning" type="submit" name="submit" value="Rendirse">
                 Rendirse
             </button>
+
+            <button class="btn btn-primary" type="submit" name="submit" value="Sin probar">
+                Colores sin probar
+            </button>
+
+            <button class="btn btn-danger" type="submit" name="submit" value="Deshacer">
+                Deshacer jugada
+            </button>
+
+            <div>
+                <select name="color_consulta" class="select select-bordered select-sm">
+                    <?php foreach (\Utils\Controllers\Clave::COLORES as $color): ?>
+                        <option value="<?=$color?>"><?=ucfirst($color)?></option>
+                    <?php endforeach; ?>
+                </select>
+                <button class="btn btn-info btn-sm" type="submit" name="submit" value="Comprobar color">
+                    Comprobar color
+                </button>
+            </div>
+
+            <hr>
+            <button class="btn btn-accent" type="submit" name="submit" value="Marcador">
+                Ver marcador
+            </button>
         </form>
     </div>
 </div>

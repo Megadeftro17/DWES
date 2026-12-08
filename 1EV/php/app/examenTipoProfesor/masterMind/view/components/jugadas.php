@@ -1,15 +1,15 @@
 <div>
     <div>
-        <h2>Información </h2>
+        <h2>Información</h2>
 
-        <?php if (isset($html_clave)):?>
+        <?php if (isset($html_clave)): ?>
             <div class="bg-base-200 rounded-xl p-4 mb-6 text-center">
                 <h2>Combinación secreta</h2>
                 <div class='flex justify-center gap-3 my-4'>
-                    <?=$html_clave?>
+                    <?= $html_clave ?>
                 </div>
             </div>
-        <?php endif;?>
+        <?php endif; ?>
 
         <?php if (!empty($html_historico)): ?>
             <?= $html_historico ?>

@@ -42,6 +42,9 @@ class Jugada
                 $this->colores++;
             }
         }
+
+        // Array de los colores usados
+        $_SESSION['usados'] = array_unique(array_merge($_SESSION['usados'] ?? [], $this->combinacion));
     }
 
     public function save_jugada(): string
@@ -73,5 +76,10 @@ class Jugada
         }
 
         return $html;
+    }
+
+    public function esGanador(): bool
+    {
+        return $this->posiciones === 4;
     }
 }

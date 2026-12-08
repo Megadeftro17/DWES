@@ -6,10 +6,11 @@ class Partida {
         if(empty($_SESSION['jugadas'])){
             return "";
         }
-        $html = "";
-        foreach (array_reverse($_SESSION['jugadas']) as $jugadaHtml) {
-            $html .= $jugadaHtml;
+        $html="";
+        foreach (array_reverse($_SESSION['jugadas']) as $jugada){
+            $html .=  $jugada;
         }
         return $html;
     }
+
 }

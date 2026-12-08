@@ -8,6 +8,13 @@
             </div>
         <?php endif;?>
 
+        <?php if(isset($html_sin_probar)):?>
+            <div class="bg-base-200 rounded-xl p-4 mb-4 text-center">
+                <p class="mb-2 font-semibold">Colores que aún no has usado:</p>
+                <div class="flex justify-center gap-2"><?=$html_sin_probar?></div>
+            </div>
+        <?php endif;?>
+
         <?php if (isset($html_clave)):?>
             <div class="bg-base-200 rounded-xl p-4 mb-6 text-center">
                 <h2>Combinación secreta</h2>
@@ -36,5 +43,17 @@
                 </p>
             </div>
         <?php endif; ?>
+
+        <?php if(isset($html_color_check)): ?>
+            <div class="bg-base-200 rounded-xl p-4 mb-6 text-center">
+                <?= $html_color_check ?>
+            </div>
+        <?php endif; ?>
+
+        <?php if (isset($html_marcador)): ?>
+            <div class="bg-base-200 rounded-xl p-4 mb-6 text-center">
+                <?=$html_marcador?>
+            </div>
+        <?php endif;?>
     </div>
 </div>
