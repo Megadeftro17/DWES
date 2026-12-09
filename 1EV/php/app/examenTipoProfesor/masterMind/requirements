@@ -1,0 +1,7 @@
+Listado de requisitos MasterMind
+- Guardar el estado entre recargas: Como cada vez que pulsas un botón se vuelve a ejecutar index.php, hace falta usar $_SESSION (iniciando session_start() al inicio) para no perder ni la clave secreta, ni las jugadas anteriores, ni el contador de colores.
+- Validar los datos en el servidor: Aunque en el HTML ponga disabled en la opción inicial de los <select>, en Jugada::validar_jugar() hay que comprobar en PHP que lleguen 4 colores, que existan dentro de Clave::COLORES y que no vengan repetidos usando array_unique().
+- Controlar los tipos estrictos: Como index.php lleva declare(strict_types=1); y el constructor de Jugada exige un array, si el usuario pulsa "Jugar" sin haber elegido ningún color, $_POST['combinacion'] no se envía. Por eso en route.php hay que recogerlo con $_POST['combinacion'] ?? [] para evitar un TypeError.
+- Separar la lógica de las vistas: No mezclar los cálculos PHP con el HTML de las páginas. Las clases (Clave, Jugada, Partida, Plantilla) preparan los datos o fragmentos de HTML, route.php decide qué hacer según el botón pulsado ($_POST['submit']) y en view/ solo imprimen las variables.
+- Autocarga de clases con Composer (PSR-4): Usar autoload y los namespaces (Utils\Controllers y Utils\Templates) para cargar las clases automáticamente sin ir poniendo require en cada archivo.
+- Limpiar la sesión al reiniciar: Vaciar $_SESSION['clave'], $_SESSION['jugadas'] y $_SESSION['conteo_colores'] tanto al pulsar "Resetear clave" como al iniciar una nueva partida para no arrastrar datos viejos.

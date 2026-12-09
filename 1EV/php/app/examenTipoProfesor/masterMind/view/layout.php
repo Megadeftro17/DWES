@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="css/style.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <title>Document</title>
+    <title>MasterMind</title>
 </head>
 <body>
 
@@ -50,7 +50,7 @@
         Swal.fire({
             title: "<?= $titulo_js?>",
             text: "<?=$mensaje_js?>",
-            icon: "question"
+            icon: "info"
         });
     </script>
 <?php endif; ?>

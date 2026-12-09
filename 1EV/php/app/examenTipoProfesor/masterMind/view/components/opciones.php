@@ -5,11 +5,14 @@
         <form action="index.php" method="post">
             <button class="btn btn-primary" type="submit" value="<?=$ver_ocultar_clave?>" name="submit">
                 <?=$ver_ocultar_clave?>
-<!--                TODO el label es un valor que generaré en html -->
             </button>
 
             <button class="btn btn-outline btn-error" type="submit" value="Resetear clave" name="submit">
                 Resetear clave
+            </button>
+
+            <button class="btn btn-error" type="submit" value="Ver porcentajes" name="submit">
+                Ver porcentajes
             </button>
         </form>
     </div>

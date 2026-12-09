@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a772a457-489c-43b5-8590-bd2a2a614e09" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings" synchronizationState="SYNCHRONIZE">
+    <pharConfigPath>$PROJECT_DIR$/masterMind/composer.json</pharConfigPath>
+    <execution>
+      <executable />
+    </execution>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../../.." />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000011129" />
+      <entry key="MS500" value="1.0070725643467262" />
+      <entry key="S2" value="1.487687220197136" />
+      <entry key="S5" value="2.1372934659338996" />
+      <entry key="S10" value="2.508659952004974" />
+      <entry key="S30" value="3.1251877419859766" />
+      <entry key="S60" value="5.085312853214284" />
+      <entry key="M2" value="10.928477147963347" />
+      <entry key="M5" value="35.064778708737265" />
+      <entry key="M10" value="87.628735990202" />
+      <entry key="M15" value="132.15106392543117" />
+      <entry key="M30" value="209.9839217052514" />
+      <entry key="H1" value="269.57261821718134" />
+      <entry key="H2" value="306.7453909436016" />
+      <entry key="H4" value="327.5495106318855" />
+      <entry key="D1" value="346.138127624019" />
+      <entry key="W1" value="349.44528334980146" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="6.995610488952137E-105" />
+      <entry key="S2" value="9.145477910006472E-27" />
+      <entry key="S5" value="3.841633142285075E-11" />
+      <entry key="S10" value="6.2530506073884065E-6" />
+      <entry key="S30" value="0.023425091177176293" />
+      <entry key="S60" value="0.24570248140237372" />
+      <entry key="M2" value="0.9340018853815557" />
+      <entry key="M5" value="2.799960660430673" />
+      <entry key="M10" value="6.2585975178209114" />
+      <entry key="M15" value="9.339223368841594" />
+      <entry key="M30" value="15.038947722804203" />
+      <entry key="H1" value="19.610722496268224" />
+      <entry key="H2" value="22.535747362438414" />
+      <entry key="H4" value="24.194265736382842" />
+      <entry key="D1" value="25.688245941922474" />
+      <entry key="W1" value="25.95519140774715" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9460576467261479" />
+      <entry key="MS500" value="0.9928571566004074" />
+      <entry key="S2" value="1.3779516755831769" />
+      <entry key="S5" value="2.0189120683450277" />
+      <entry key="S10" value="2.4258649574440168" />
+      <entry key="S30" value="3.107655674328698" />
+      <entry key="S60" value="5.283529360800581" />
+      <entry key="M2" value="11.80338890446904" />
+      <entry key="M5" value="37.81074413250373" />
+      <entry key="M10" value="93.84104103178933" />
+      <entry key="M15" value="141.4490544677326" />
+      <entry key="M30" value="224.99282688681282" />
+      <entry key="H1" value="289.1645357585117" />
+      <entry key="H2" value="329.27052027991846" />
+      <entry key="H4" value="351.73812171955564" />
+      <entry key="D1" value="371.825379125578" />
+      <entry key="W1" value="375.4003313657829" />
+    </decayedShown>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/bin/php">
+    <include_path>
+      <path value="$PROJECT_DIR$/masterMind/vendor/composer" />
+    </include_path>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MrxkJo5bDOrSqbc47VzcA92l3S" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/home/alumno/DAW2/DWES/1EV/php/app/examenTipoProfesor",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.keymap",
+    "studio.ml.bot.history.legacyLocationsMigrated": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PS-263.7307.352" />
+        <option value="bundled-php-predefined-a98d8de5180a-ec844a175cc0-com.jetbrains.php.sharedIndexes-PS-263.7307.352" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a772a457-489c-43b5-8590-bd2a2a614e09" name="Changes" comment="" />
+      <created>1789633568812</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1789633568812</updated>
+      <workItem from="1789633569850" duration="30000" />
+      <workItem from="1796122630350" duration="3221000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
